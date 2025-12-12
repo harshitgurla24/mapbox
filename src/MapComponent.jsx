@@ -116,7 +116,7 @@ const MapComponent = ({
         ref={mapContainerRef}
         className="map-container"
         style={{
-          height: height,
+          height: window.innerWidth <= 768 ? "350px" : height,
           width: "100%"
         }}
       />

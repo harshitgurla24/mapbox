@@ -88,6 +88,10 @@
 
 /* Responsive Design */
 @media (max-width: 768px) {
+  .map-container-wrapper {
+    width: 85%;
+  }
+
   .map-header {
     padding: 12px;
   }
@@ -109,6 +113,10 @@
 }
 
 @media (max-width: 480px) {
+  .map-container-wrapper {
+    width: 95%;
+  }
+
   .map-header h3 {
     font-size: 14px;
   }
